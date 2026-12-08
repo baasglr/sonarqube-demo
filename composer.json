@@ -1,0 +1,15 @@
+{
+    "name": "demo/sonarqube-demo-shop",
+    "description": "INTENTIONALLY VULNERABLE demo project for SonarQube for IDE. Do not deploy.",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "phpmailer/phpmailer": "5.2.18",
+        "guzzlehttp/guzzle": "6.5.0",
+        "twig/twig": "1.38.0",
+        "monolog/monolog": "1.24.0"
+    },
+    "config": {
+        "allow-plugins": false
+    }
+}

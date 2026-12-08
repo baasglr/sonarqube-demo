@@ -1,0 +1,53 @@
+<!-- !!! INTENTIONALLY BAD DEMO PAGE - DO NOT DEPLOY !!! -->
+<!-- Planted: missing doctype and lang, missing title, images without alt, tables for layout
+     without headers, deprecated tags, duplicate ids, inline event handlers and styles,
+     target=_blank without rel, insecure http resources, form over http, inputs without labels -->
+<html>
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="http://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/cart.js"></script>
+</head>
+<body onload="init()">
+    <center><font color="red" size="5">Welcome to the Demo Shop!</font></center>
+    <marquee>Big sale today!</marquee>
+
+    <img src="img/logo.png">
+    <img src="img/banner.png" width="800">
+
+    <div id="main">
+        <table width="100%" border="0">
+            <tr>
+                <td><b>Product</b></td>
+                <td><b>Price</b></td>
+            </tr>
+            <tr>
+                <td>Laptop</td>
+                <td>999</td>
+            </tr>
+        </table>
+    </div>
+
+    <div id="main" style="color: #ff0000; font-size: 13px;">Duplicate id!</div>
+
+    <form action="../src/login.php?next=/public/index.html" method="post">
+        <input type="text" name="username" placeholder="Username">
+        <input type="password" name="password" autocomplete="on">
+        <input type="submit" value="Login">
+    </form>
+
+    <form action="../src/search.php" method="get">
+        <input type="text" name="q" id="q">
+        <button onclick="doSearch()">Search</button>
+    </form>
+
+    <div id="output"></div>
+
+    <a href="https://example.com" target="_blank">Partner site</a>
+    <a href="javascript:void(0)" onclick="addToCart(1, 'Laptop', 999)">Add to cart</a>
+
+    <iframe src="http://example.com/ads"></iframe>
+</body>
+</html>

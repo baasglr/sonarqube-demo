@@ -1,0 +1,16 @@
+{
+  "name": "sonarqube-demo-shop",
+  "version": "0.0.1",
+  "private": true,
+  "description": "INTENTIONALLY VULNERABLE demo project for SonarQube for IDE. Do not install in production, do not deploy.",
+  "dependencies": {
+    "lodash": "4.17.15",
+    "jquery": "3.4.1",
+    "minimist": "1.2.0",
+    "handlebars": "4.5.1",
+    "axios": "0.21.0",
+    "moment": "2.29.1",
+    "marked": "0.3.6",
+    "node-fetch": "2.6.0"
+  }
+}
