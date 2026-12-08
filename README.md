@@ -1,5 +1,10 @@
 # SonarCloud-opdrachten
 
+## Leerdoelen
+
+1. Ik kan minstens drie dingen noemen waarvoor SonarCloud gebruikt kan worden.
+2. Ik gebruik SonarCloud in mijn eigen beroepsprojecten om de kwaliteit van de projecten te waarborgen.
+
 > ⚠️ Dit project zit expres vol fouten en beveiligingslekken. Gebruik het alleen als oefenmateriaal en zet het nooit online.
 
 ## Wat is SonarCloud?
@@ -14,6 +19,8 @@ het aan je GitHub-repository, en bij elke wijziging zoekt SonarCloud naar:
 Voor elk probleem legt SonarCloud uit waarom het een probleem is en hoe je het oplost. Zo vind je fouten voordat ze in productie komen.
 
 ## Opdrachten
+
+> **Inleveren:** lever je antwoorden in via Teams.
 
 ### Opdracht 1
 
